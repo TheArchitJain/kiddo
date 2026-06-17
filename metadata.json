@@ -1,0 +1,6 @@
+{
+  "name": "Kiddo SDUI Engine",
+  "description": "A high-performance Server-Driven UI (SDUI) rendering engine for Kiddo's dynamic mobile homepage, featuring dynamic collections, active live campaign overlays, dynamic theming context providers, and optimized state collocation with zero global list re-renders.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
